@@ -9,7 +9,7 @@
   </parent>
 
   <artifactId>plexus-interpolation</artifactId>
-  <version>1.30.1</version>
+  <version>1.30.2-SNAPSHOT</version>
   <packaging>bundle</packaging>
 
   <name>Plexus Interpolation API</name>
@@ -19,7 +19,7 @@
   <scm>
     <connection>scm:git:https://github.com/codehaus-plexus/plexus-interpolation.git</connection>
     <developerConnection>scm:git:https://github.com/codehaus-plexus/plexus-interpolation.git</developerConnection>
-    <tag>plexus-interpolation-1.30.1</tag>
+    <tag>master</tag>
     <url>https://github.com/codehaus-plexus/plexus-interpolation/tree/${project.scm.tag}/</url>
   </scm>
 
@@ -35,7 +35,7 @@
   </distributionManagement>
 
   <properties>
-    <project.build.outputTimestamp>2026-12-05T22:11:59Z</project.build.outputTimestamp>
+    <project.build.outputTimestamp>2026-12-05T22:12:08Z</project.build.outputTimestamp>
   </properties>
 
   <dependencies>
