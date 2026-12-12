@@ -19,11 +19,11 @@ package org.codehaus.plexus.interpolation.reflection;
 
 import java.lang.reflect.Method;
 import java.util.ArrayList;
-import java.util.Hashtable;
 import java.util.Iterator;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 /**
  * <b>NOTE:</b> This class was copied from plexus-utils, to allow this library
@@ -42,7 +42,7 @@ public class MethodMap {
     /**
      * Keep track of all methods with the same name.
      */
-    Map<String, List<Method>> methodByNameMap = new Hashtable<>();
+    Map<String, List<Method>> methodByNameMap = new ConcurrentHashMap<>();
 
     /**
      * Add a method to a list of methods by name.

@@ -19,8 +19,8 @@ package org.codehaus.plexus.interpolation.reflection;
 
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
-import java.util.Hashtable;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 /**
  * <b>NOTE:</b> This class was copied from plexus-utils, to allow this library
@@ -50,7 +50,7 @@ public class ClassMap {
      * Cache of Methods, or CACHE_MISS, keyed by method
      * name and actual arguments used to find it.
      */
-    private Map<String, Object> methodCache = new Hashtable<>();
+    private Map<String, Object> methodCache = new ConcurrentHashMap<>();
 
     private MethodMap methodMap = new MethodMap();
 
