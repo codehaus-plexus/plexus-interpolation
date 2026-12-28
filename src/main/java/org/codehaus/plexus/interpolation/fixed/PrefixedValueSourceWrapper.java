@@ -36,8 +36,6 @@ public class PrefixedValueSourceWrapper implements FixedValueSource {
 
     private boolean allowUnprefixedExpressions;
 
-    private String lastExpression;
-
     /**
      * Wrap the given value source, but first trim the given prefix from any
      * expressions before they are passed along for resolution. If an expression
